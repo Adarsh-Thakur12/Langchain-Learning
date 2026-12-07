@@ -3,15 +3,11 @@ from dotenv import load_dotenv
 from langchain_core.output_parsers import StrOutputParser
 from langchain_huggingface import ChatHuggingFace,HuggingFaceEndpoint
 from langchain_core.runnables import RunnableSequence
+from langchain_ollama import ChatOllama
 
 load_dotenv()
 
-llm=HuggingFaceEndpoint(
-    repo_id="Qwen/Qwen2.5-72B-Instruct",
-    task="text-generation"
-)
-
-model=ChatHuggingFace(llm=llm)
+model = ChatOllama(model="qwen2.5:3b")
 
 parser=StrOutputParser()
 

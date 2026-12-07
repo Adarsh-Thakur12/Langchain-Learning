@@ -6,7 +6,7 @@ from langchain_core.output_parsers import StrOutputParser
 load_dotenv()
 
 llm=HuggingFaceEndpoint(
-    repo_id="Qwen/Qwen2.5-72B-Instruct",
+    repo_id="taobao-mnn/MNN-Pocket-0.3B",
     task="text-generation"
 )
 

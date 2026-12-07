@@ -1,0 +1,44 @@
+LangChain TextLoader Test Document
+
+Purpose
+
+This file is a sample plain-text document for testing LangChain’s
+TextLoader. TextLoader reads a local .txt file and loads its contents
+into a LangChain Document.
+
+About LangChain
+
+LangChain is a framework for building applications powered by language
+models. It provides components for loading documents, splitting text,
+creating embeddings, retrieving relevant information, and building
+question-answering workflows.
+
+TextLoader Example
+
+A typical Python example looks like this:
+
+    from langchain_community.document_loaders import TextLoader
+
+    loader = TextLoader("sample.txt", encoding="utf-8")
+    documents = loader.load()
+
+    print(documents[0].page_content)
+    print(documents[0].metadata)
+
+Sample Content for Testing
+
+The RAG (Retrieval-Augmented Generation) workflow combines information
+retrieval with text generation. First, documents are loaded from one or
+more sources. Next, the text is split into smaller chunks. Each chunk
+can be converted into an embedding and stored in a vector database. When
+a user asks a question, the system retrieves relevant chunks and
+provides them as context to a language model.
+
+Example Questions
+
+1.  What is LangChain?
+2.  What does TextLoader do?
+3.  What are the main steps in a RAG workflow?
+4.  Why is document chunking useful?
+
+End of test document.
